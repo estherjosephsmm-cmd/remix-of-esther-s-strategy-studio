@@ -43,7 +43,7 @@ export function Hero() {
 
           <h1 className="mt-6 font-display text-4xl leading-[1.05] font-black tracking-tight text-balance sm:text-5xl lg:text-6xl">
             Content and strategy that{" "}
-            <span className="animate-reveal-wipe inline-block text-rose">
+            <span className="animate-reveal-fade text-rose">
               book out your calendar
             </span>
             , not just fill your feed.
