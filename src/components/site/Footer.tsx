@@ -35,7 +35,7 @@ export function Footer() {
         </ul>
       </div>
 
-      <p className="mx-auto mt-10 max-w-6xl px-5 text-xs text-slate">
+      <p className="mx-auto mt-10 max-w-6xl px-5 text-xs text-bubblegum/70">
         © 2026 Esther Joseph. All rights reserved.
       </p>
     </footer>
