@@ -17,6 +17,11 @@ import wellness3 from "@/assets/wellness_3.png.asset.json";
 import wellness4 from "@/assets/wellness_4.png.asset.json";
 import wellness5 from "@/assets/wellness_5.png.asset.json";
 import wellness6 from "@/assets/wellness_6.png.asset.json";
+import derma1 from "@/assets/derma_1.png.asset.json";
+import derma2 from "@/assets/derma_2.png.asset.json";
+import derma3 from "@/assets/derma_3.png.asset.json";
+import derma4 from "@/assets/derma_4.png.asset.json";
+import derma5 from "@/assets/derma_5.png.asset.json";
 
 /** Slides for the featured Instagram carousel (swipeable). */
 const CAROUSEL_01 = [
@@ -35,6 +40,15 @@ const CAROUSEL_02 = [
   { src: wellness4.url, alt: "Slide: hormone therapy" },
   { src: wellness5.url, alt: "Slide: sexual health and wellness" },
   { src: wellness6.url, alt: "Closing slide: book a consultation today" },
+];
+
+/** Slides for the dermal filler educational carousel (swipeable). */
+const CAROUSEL_03 = [
+  { src: derma1.url, alt: "Cover slide: Thinking about filler?" },
+  { src: derma2.url, alt: "Slide: what is dermal filler" },
+  { src: derma3.url, alt: "Slide: what does it do" },
+  { src: derma4.url, alt: "Slide: common treatment areas" },
+  { src: derma5.url, alt: "Slide: what to expect" },
 ];
 
 /** Swipeable slide deck used for carousel portfolio pieces. */
@@ -76,11 +90,6 @@ function SlideCarousel({
  */
 const WORK_ITEMS = [
   {
-    image: "https://placehold.co/900x1100/FCE4EC/C8A2E0?text=Carousel+03",
-    alt: "Educational carousel designed for an aesthetic clinic",
-    caption: "Educational carousel for an aesthetic clinic",
-  },
-  {
     image: "https://placehold.co/900x1100/F8BBD0/EC5E8A?text=Graphic+04",
     alt: "Promotional graphic set designed for a skincare brand",
     caption: "Promotional graphics for a skincare brand",
@@ -111,7 +120,7 @@ export function Work() {
           </p>
         </Reveal>
 
-        <div className="mt-14 grid gap-10 sm:grid-cols-2">
+        <div className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
           <Reveal>
             <SlideCarousel
               slides={CAROUSEL_01}
@@ -122,6 +131,12 @@ export function Work() {
             <SlideCarousel
               slides={CAROUSEL_02}
               caption="Wellness services carousel for an aesthetic clinic — swipe through the slides"
+            />
+          </Reveal>
+          <Reveal delay={240}>
+            <SlideCarousel
+              slides={CAROUSEL_03}
+              caption="Educational carousel for a med spa — swipe through the slides"
             />
           </Reveal>
         </div>
