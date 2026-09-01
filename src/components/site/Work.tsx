@@ -66,7 +66,7 @@ export function Work() {
           </p>
         </Reveal>
 
-        <Reveal className="mt-14">
+        <Reveal className="mx-auto mt-14 max-w-md">
           <figure className="group">
             <Carousel opts={{ loop: true }} className="w-full">
               <CarouselContent>
