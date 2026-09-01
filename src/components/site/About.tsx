@@ -1,8 +1,5 @@
 import { Reveal, ScriptLabel, CountUp } from "./shared";
 
-// Image source: swap this URL for the real about portrait.
-const ABOUT_PORTRAIT = "https://placehold.co/900x1100/F8BBD0/1B1B1B?text=Esther";
-
 const STATS = [
   { value: 5, suffix: "", label: "Clinics across 5 countries in active outreach" },
   { value: 100, suffix: "%", label: "Niche focus on medical aesthetics" },
