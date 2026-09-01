@@ -1,9 +1,9 @@
 import { Heart } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CAL_LINK } from "./shared";
+import estherAsset from "@/assets/esther.png.asset.json";
 
-// Image source: swap this URL for the real hero portrait.
-const HERO_PORTRAIT = "https://placehold.co/800x800/FCE4EC/EC5E8A?text=Esther+Joseph";
+const HERO_PORTRAIT = estherAsset.url;
 
 const FLOATING_HEARTS = [
   { left: "6%", top: "62%", size: 22, delay: "0s", duration: "11s" },
