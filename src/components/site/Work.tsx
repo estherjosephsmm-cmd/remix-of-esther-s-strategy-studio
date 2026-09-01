@@ -11,6 +11,12 @@ import hair2 from "@/assets/hair_2.png.asset.json";
 import hair3 from "@/assets/hair_3.png.asset.json";
 import hair4 from "@/assets/hair_4.png.asset.json";
 import hair5 from "@/assets/hair_5.png.asset.json";
+import wellness1 from "@/assets/wellness_1.png.asset.json";
+import wellness2 from "@/assets/wellness_2.png.asset.json";
+import wellness3 from "@/assets/wellness_3.png.asset.json";
+import wellness4 from "@/assets/wellness_4.png.asset.json";
+import wellness5 from "@/assets/wellness_5.png.asset.json";
+import wellness6 from "@/assets/wellness_6.png.asset.json";
 
 /** Slides for the featured Instagram carousel (swipeable). */
 const CAROUSEL_01 = [
@@ -21,15 +27,54 @@ const CAROUSEL_01 = [
   { src: hair5.url, alt: "Closing slide: book a consultation" },
 ];
 
+/** Slides for the wellness services carousel (swipeable). */
+const CAROUSEL_02 = [
+  { src: wellness1.url, alt: "Cover slide: Our Wellness Services" },
+  { src: wellness2.url, alt: "Slide: medical weight loss services" },
+  { src: wellness3.url, alt: "Slide: vitamin injections" },
+  { src: wellness4.url, alt: "Slide: hormone therapy" },
+  { src: wellness5.url, alt: "Slide: sexual health and wellness" },
+  { src: wellness6.url, alt: "Closing slide: book a consultation today" },
+];
+
+/** Swipeable slide deck used for carousel portfolio pieces. */
+function SlideCarousel({
+  slides,
+  caption,
+}: {
+  slides: { src: string; alt: string }[];
+  caption: string;
+}) {
+  return (
+    <figure className="group">
+      <Carousel opts={{ loop: true }} className="w-full">
+        <CarouselContent>
+          {slides.map((slide) => (
+            <CarouselItem key={slide.src}>
+              <div className="overflow-hidden rounded-3xl bg-blush">
+                <img
+                  src={slide.src}
+                  alt={slide.alt}
+                  loading="lazy"
+                  className="aspect-[4/5] w-full object-cover"
+                  draggable={false}
+                />
+              </div>
+            </CarouselItem>
+          ))}
+        </CarouselContent>
+        <CarouselPrevious className="left-3 hidden sm:flex" />
+        <CarouselNext className="right-3 hidden sm:flex" />
+      </Carousel>
+      <figcaption className="mt-3 text-sm text-slate">{caption}</figcaption>
+    </figure>
+  );
+}
+
 /**
  * Portfolio items. Swap `image` and `caption` individually as real work lands.
  */
 const WORK_ITEMS = [
-  {
-    image: "https://placehold.co/900x1100/F8BBD0/1B1B1B?text=Design+02",
-    alt: "Content design layouts created for a wellness brand",
-    caption: "Content design for a wellness brand",
-  },
   {
     image: "https://placehold.co/900x1100/FCE4EC/C8A2E0?text=Carousel+03",
     alt: "Educational carousel designed for an aesthetic clinic",
@@ -66,32 +111,20 @@ export function Work() {
           </p>
         </Reveal>
 
-        <Reveal className="mx-auto mt-14 max-w-md">
-          <figure className="group">
-            <Carousel opts={{ loop: true }} className="w-full">
-              <CarouselContent>
-                {CAROUSEL_01.map((slide) => (
-                  <CarouselItem key={slide.src}>
-                    <div className="overflow-hidden rounded-3xl bg-blush">
-                      <img
-                        src={slide.src}
-                        alt={slide.alt}
-                        loading="lazy"
-                        className="aspect-[4/5] w-full object-cover"
-                        draggable={false}
-                      />
-                    </div>
-                  </CarouselItem>
-                ))}
-              </CarouselContent>
-              <CarouselPrevious className="left-3 hidden sm:flex" />
-              <CarouselNext className="right-3 hidden sm:flex" />
-            </Carousel>
-            <figcaption className="mt-3 text-sm text-slate">
-              Instagram carousel for a hair brand — swipe through the slides
-            </figcaption>
-          </figure>
-        </Reveal>
+        <div className="mt-14 grid gap-10 sm:grid-cols-2">
+          <Reveal>
+            <SlideCarousel
+              slides={CAROUSEL_01}
+              caption="Instagram carousel for a hair brand — swipe through the slides"
+            />
+          </Reveal>
+          <Reveal delay={120}>
+            <SlideCarousel
+              slides={CAROUSEL_02}
+              caption="Wellness services carousel for an aesthetic clinic — swipe through the slides"
+            />
+          </Reveal>
+        </div>
 
         <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {WORK_ITEMS.map((item, index) => (
