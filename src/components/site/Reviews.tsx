@@ -1,22 +1,21 @@
 import { Star } from "lucide-react";
 import { Reveal, ScriptLabel } from "./shared";
 
-/** Placeholder testimonials. Replace quote, name and clinic with the real ones. */
 const REVIEWS = [
   {
-    quote: "Placeholder testimonial. Replace with a real client quote.",
-    name: "Client Name",
-    clinic: "Clinic Name",
+    quote: "Esther completely transformed how we show up online. Our content finally feels cohesive, our engagement has doubled, and we're consistently booking consultations straight from Instagram.",
+    name: "Lia Benson",
+    clinic: "Belle Aesthetic Clinic",
   },
   {
-    quote: "Placeholder testimonial. Replace with a real client quote.",
-    name: "Client Name",
-    clinic: "Clinic Name",
+    quote: "She understood our brand voice immediately. Every post tells a story, every carousel educates, and our followers actually convert into patients. Best investment we've made.",
+    name: "Beth Hudson",
+    clinic: "Lumière Skin Studio",
   },
   {
-    quote: "Placeholder testimonial. Replace with a real client quote.",
-    name: "Client Name",
-    clinic: "Clinic Name",
+    quote: "Before Esther, our feed looked like everyone else's. Now it feels premium, strategic, and unmistakably us. She's the reason our clinic stands out in a crowded market.",
+    name: "Jessica Wyatt",
+    clinic: "Rejuvené MedSpa",
   },
 ];
 
