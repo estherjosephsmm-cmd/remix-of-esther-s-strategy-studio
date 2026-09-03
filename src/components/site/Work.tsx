@@ -113,14 +113,11 @@ export function Work() {
   return (
     <section id="work" className="bg-cloud py-24 lg:py-32">
       <div className="mx-auto max-w-6xl px-5">
-        <Reveal className="max-w-2xl">
+        <Reveal className="max-w-3xl">
           <ScriptLabel>My Work</ScriptLabel>
           <h2 className="mt-3 font-display text-3xl leading-tight font-black tracking-tight text-balance sm:text-4xl">
-            A look at the content I create
+            A selection of content concepts that demonstrate my approach to strategic storytelling, visual consistency, and audience-focused content creation.
           </h2>
-          <p className="mt-4 text-base text-slate">
-            Carousels, graphics, and content design pulled from real projects.
-          </p>
         </Reveal>
 
         <div className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
@@ -151,23 +148,12 @@ export function Work() {
               caption="Skincare habit carousel for a med spa — swipe through the slides"
             />
           </Reveal>
-          {WORK_ITEMS.map((item, index) => (
-            <Reveal as="li" key={item.caption} delay={((index + 1) % 3) * 120}>
-              <figure className="group h-full">
-                <div className="overflow-hidden rounded-3xl bg-blush">
-                  <img
-                    src={item.image}
-                    alt={item.alt}
-                    width={900}
-                    height={1100}
-                    loading="lazy"
-                    className="aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
-                  />
-                </div>
-                <figcaption className="mt-3 text-sm text-slate">{item.caption}</figcaption>
-              </figure>
-            </Reveal>
-          ))}
+          <Reveal as="li" delay={120}>
+            <SlideCarousel
+              slides={CAROUSEL_05}
+              caption="Instagram profile concepts — swipe through the storytelling approach"
+            />
+          </Reveal>
         </ul>
       </div>
     </section>
