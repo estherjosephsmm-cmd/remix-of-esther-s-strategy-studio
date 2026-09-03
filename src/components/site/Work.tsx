@@ -67,6 +67,14 @@ const CAROUSEL_04 = [
   { src: skincare4.url, alt: "Slide: skipping sunscreen risks" },
 ];
 
+/** Slides for the Instagram content-concepts carousel (swipeable). */
+const CAROUSEL_05 = [
+  { src: instagram1.url, alt: "Instagram profile concept: skinbymia" },
+  { src: instagram2.url, alt: "Instagram profile concept: Lightskin skincare" },
+  { src: instagram3.url, alt: "Instagram profile concept: Glamhouse jewelry" },
+  { src: instagram4.url, alt: "Instagram profile concept: Prestige Nail Bar" },
+];
+
 /** Swipeable slide deck used for carousel portfolio pieces. */
 function SlideCarousel({
   slides,
@@ -100,22 +108,6 @@ function SlideCarousel({
     </figure>
   );
 }
-
-/**
- * Portfolio items. Swap `image` and `caption` individually as real work lands.
- */
-const WORK_ITEMS = [
-  {
-    image: "https://placehold.co/900x1100/FCE4EC/1B1B1B?text=Carousel+05",
-    alt: "Story-led carousel designed for a beauty studio",
-    caption: "Story-led carousel for a beauty studio",
-  },
-  {
-    image: "https://placehold.co/900x1100/C8A2E0/FFFFFF?text=Design+06",
-    alt: "Brand template set designed for a lifestyle brand",
-    caption: "Brand template set for a lifestyle brand",
-  },
-];
 
 export function Work() {
   return (
