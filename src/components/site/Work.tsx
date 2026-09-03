@@ -26,6 +26,10 @@ import skincare1 from "@/assets/skincare_1.png.asset.json";
 import skincare2 from "@/assets/skincare_2.png.asset.json";
 import skincare3 from "@/assets/skincare_3.png.asset.json";
 import skincare4 from "@/assets/skincare_4.png.asset.json";
+import instagram1 from "@/assets/instagram_1.png.asset.json";
+import instagram2 from "@/assets/instagram_2.png.asset.json";
+import instagram3 from "@/assets/instagram_3.png.asset.json";
+import instagram4 from "@/assets/instagram_4.png.asset.json";
 
 /** Slides for the featured Instagram carousel (swipeable). */
 const CAROUSEL_01 = [
