@@ -149,8 +149,14 @@ export function Work() {
         </div>
 
         <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <Reveal as="li">
+            <SlideCarousel
+              slides={CAROUSEL_04}
+              caption="Skincare habit carousel for a med spa — swipe through the slides"
+            />
+          </Reveal>
           {WORK_ITEMS.map((item, index) => (
-            <Reveal as="li" key={item.caption} delay={(index % 3) * 120}>
+            <Reveal as="li" key={item.caption} delay={((index + 1) % 3) * 120}>
               <figure className="group h-full">
                 <div className="overflow-hidden rounded-3xl bg-blush">
                   <img
