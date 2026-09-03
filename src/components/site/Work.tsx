@@ -22,6 +22,10 @@ import derma2 from "@/assets/derma_2.png.asset.json";
 import derma3 from "@/assets/derma_3.png.asset.json";
 import derma4 from "@/assets/derma_4.png.asset.json";
 import derma5 from "@/assets/derma_5.png.asset.json";
+import skincare1 from "@/assets/skincare_1.png.asset.json";
+import skincare2 from "@/assets/skincare_2.png.asset.json";
+import skincare3 from "@/assets/skincare_3.png.asset.json";
+import skincare4 from "@/assets/skincare_4.png.asset.json";
 
 /** Slides for the featured Instagram carousel (swipeable). */
 const CAROUSEL_01 = [
@@ -49,6 +53,14 @@ const CAROUSEL_03 = [
   { src: derma3.url, alt: "Slide: what does it do" },
   { src: derma4.url, alt: "Slide: common treatment areas" },
   { src: derma5.url, alt: "Slide: what to expect" },
+];
+
+/** Slides for the skincare habits carousel (swipeable). */
+const CAROUSEL_04 = [
+  { src: skincare1.url, alt: "Slide: daily habits that may worsen rosacea" },
+  { src: skincare2.url, alt: "Slide: over-exfoliation warning" },
+  { src: skincare3.url, alt: "Slide: hot showers and skin barrier" },
+  { src: skincare4.url, alt: "Slide: skipping sunscreen risks" },
 ];
 
 /** Swipeable slide deck used for carousel portfolio pieces. */
