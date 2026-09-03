@@ -102,11 +102,6 @@ function SlideCarousel({
  */
 const WORK_ITEMS = [
   {
-    image: "https://placehold.co/900x1100/F8BBD0/EC5E8A?text=Graphic+04",
-    alt: "Promotional graphic set designed for a skincare brand",
-    caption: "Promotional graphics for a skincare brand",
-  },
-  {
     image: "https://placehold.co/900x1100/FCE4EC/1B1B1B?text=Carousel+05",
     alt: "Story-led carousel designed for a beauty studio",
     caption: "Story-led carousel for a beauty studio",
