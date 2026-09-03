@@ -26,6 +26,10 @@ import skincare1 from "@/assets/skincare_1.png.asset.json";
 import skincare2 from "@/assets/skincare_2.png.asset.json";
 import skincare3 from "@/assets/skincare_3.png.asset.json";
 import skincare4 from "@/assets/skincare_4.png.asset.json";
+import instagram1 from "@/assets/instagram_1.png.asset.json";
+import instagram2 from "@/assets/instagram_2.png.asset.json";
+import instagram3 from "@/assets/instagram_3.png.asset.json";
+import instagram4 from "@/assets/instagram_4.png.asset.json";
 
 /** Slides for the featured Instagram carousel (swipeable). */
 const CAROUSEL_01 = [
@@ -63,6 +67,14 @@ const CAROUSEL_04 = [
   { src: skincare4.url, alt: "Slide: skipping sunscreen risks" },
 ];
 
+/** Slides for the Instagram content-concepts carousel (swipeable). */
+const CAROUSEL_05 = [
+  { src: instagram1.url, alt: "Instagram profile concept: skinbymia" },
+  { src: instagram2.url, alt: "Instagram profile concept: Lightskin skincare" },
+  { src: instagram3.url, alt: "Instagram profile concept: Glamhouse jewelry" },
+  { src: instagram4.url, alt: "Instagram profile concept: Prestige Nail Bar" },
+];
+
 /** Swipeable slide deck used for carousel portfolio pieces. */
 function SlideCarousel({
   slides,
@@ -97,34 +109,15 @@ function SlideCarousel({
   );
 }
 
-/**
- * Portfolio items. Swap `image` and `caption` individually as real work lands.
- */
-const WORK_ITEMS = [
-  {
-    image: "https://placehold.co/900x1100/FCE4EC/1B1B1B?text=Carousel+05",
-    alt: "Story-led carousel designed for a beauty studio",
-    caption: "Story-led carousel for a beauty studio",
-  },
-  {
-    image: "https://placehold.co/900x1100/C8A2E0/FFFFFF?text=Design+06",
-    alt: "Brand template set designed for a lifestyle brand",
-    caption: "Brand template set for a lifestyle brand",
-  },
-];
-
 export function Work() {
   return (
     <section id="work" className="bg-cloud py-24 lg:py-32">
       <div className="mx-auto max-w-6xl px-5">
-        <Reveal className="max-w-2xl">
+        <Reveal className="max-w-3xl">
           <ScriptLabel>My Work</ScriptLabel>
           <h2 className="mt-3 font-display text-3xl leading-tight font-black tracking-tight text-balance sm:text-4xl">
-            A look at the content I create
+            A selection of content concepts that demonstrate my approach to strategic storytelling, visual consistency, and audience-focused content creation.
           </h2>
-          <p className="mt-4 text-base text-slate">
-            Carousels, graphics, and content design pulled from real projects.
-          </p>
         </Reveal>
 
         <div className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
@@ -155,23 +148,12 @@ export function Work() {
               caption="Skincare habit carousel for a med spa — swipe through the slides"
             />
           </Reveal>
-          {WORK_ITEMS.map((item, index) => (
-            <Reveal as="li" key={item.caption} delay={((index + 1) % 3) * 120}>
-              <figure className="group h-full">
-                <div className="overflow-hidden rounded-3xl bg-blush">
-                  <img
-                    src={item.image}
-                    alt={item.alt}
-                    width={900}
-                    height={1100}
-                    loading="lazy"
-                    className="aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
-                  />
-                </div>
-                <figcaption className="mt-3 text-sm text-slate">{item.caption}</figcaption>
-              </figure>
-            </Reveal>
-          ))}
+          <Reveal as="li" delay={120}>
+            <SlideCarousel
+              slides={CAROUSEL_05}
+              caption="Instagram profile concepts — swipe through the storytelling approach"
+            />
+          </Reveal>
         </ul>
       </div>
     </section>
