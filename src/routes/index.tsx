@@ -4,6 +4,7 @@ import { Navigation } from "@/components/site/Navigation";
 import { Hero } from "@/components/site/Hero";
 import { About } from "@/components/site/About";
 import { Services } from "@/components/site/Services";
+import { Pricing } from "@/components/site/Pricing";
 import { Work } from "@/components/site/Work";
 import { Process } from "@/components/site/Process";
 import { Reviews } from "@/components/site/Reviews";
@@ -37,6 +38,7 @@ function Index() {
         <Hero />
         <About />
         <Services />
+        <Pricing />
         <Work />
         <Process />
         <Reviews />
