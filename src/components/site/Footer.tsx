@@ -1,7 +1,7 @@
 import { EMAIL } from "./shared";
 
 const SOCIALS = [
-  { label: "Instagram", href: "https://instagram.com/" },
+  { label: "Instagram", href: "https://www.instagram.com/social_joeesther/" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/esther-joseph-617b0a42b" },
   { label: "Email", href: `mailto:${EMAIL}` },
 ];
