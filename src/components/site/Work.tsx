@@ -1,4 +1,4 @@
-import { Reveal, ScriptLabel } from "./shared";
+import { portfolioAssetUrl, Reveal, ScriptLabel } from "./shared";
 import {
   Carousel,
   CarouselContent,
@@ -33,46 +33,46 @@ import instagram4 from "@/assets/instagram_4.png.asset.json";
 
 /** Slides for the featured Instagram carousel (swipeable). */
 const CAROUSEL_01 = [
-  { src: hair1.url, alt: "Carousel cover: the signs most women ignore until it's too late" },
-  { src: hair2.url, alt: "Slide: the tangling won't quit" },
-  { src: hair3.url, alt: "Slide: the color stopped blending" },
-  { src: hair4.url, alt: "Slide: you can feel them now" },
-  { src: hair5.url, alt: "Closing slide: book a consultation" },
+  { src: portfolioAssetUrl(hair1.url), alt: "Carousel cover: the signs most women ignore until it's too late" },
+  { src: portfolioAssetUrl(hair2.url), alt: "Slide: the tangling won't quit" },
+  { src: portfolioAssetUrl(hair3.url), alt: "Slide: the color stopped blending" },
+  { src: portfolioAssetUrl(hair4.url), alt: "Slide: you can feel them now" },
+  { src: portfolioAssetUrl(hair5.url), alt: "Closing slide: book a consultation" },
 ];
 
 /** Slides for the wellness services carousel (swipeable). */
 const CAROUSEL_02 = [
-  { src: wellness1.url, alt: "Cover slide: Our Wellness Services" },
-  { src: wellness2.url, alt: "Slide: medical weight loss services" },
-  { src: wellness3.url, alt: "Slide: vitamin injections" },
-  { src: wellness4.url, alt: "Slide: hormone therapy" },
-  { src: wellness5.url, alt: "Slide: sexual health and wellness" },
-  { src: wellness6.url, alt: "Closing slide: book a consultation today" },
+  { src: portfolioAssetUrl(wellness1.url), alt: "Cover slide: Our Wellness Services" },
+  { src: portfolioAssetUrl(wellness2.url), alt: "Slide: medical weight loss services" },
+  { src: portfolioAssetUrl(wellness3.url), alt: "Slide: vitamin injections" },
+  { src: portfolioAssetUrl(wellness4.url), alt: "Slide: hormone therapy" },
+  { src: portfolioAssetUrl(wellness5.url), alt: "Slide: sexual health and wellness" },
+  { src: portfolioAssetUrl(wellness6.url), alt: "Closing slide: book a consultation today" },
 ];
 
 /** Slides for the dermal filler educational carousel (swipeable). */
 const CAROUSEL_03 = [
-  { src: derma1.url, alt: "Cover slide: Thinking about filler?" },
-  { src: derma2.url, alt: "Slide: what is dermal filler" },
-  { src: derma3.url, alt: "Slide: what does it do" },
-  { src: derma4.url, alt: "Slide: common treatment areas" },
-  { src: derma5.url, alt: "Slide: what to expect" },
+  { src: portfolioAssetUrl(derma1.url), alt: "Cover slide: Thinking about filler?" },
+  { src: portfolioAssetUrl(derma2.url), alt: "Slide: what is dermal filler" },
+  { src: portfolioAssetUrl(derma3.url), alt: "Slide: what does it do" },
+  { src: portfolioAssetUrl(derma4.url), alt: "Slide: common treatment areas" },
+  { src: portfolioAssetUrl(derma5.url), alt: "Slide: what to expect" },
 ];
 
 /** Slides for the skincare habits carousel (swipeable). */
 const CAROUSEL_04 = [
-  { src: skincare1.url, alt: "Slide: daily habits that may worsen rosacea" },
-  { src: skincare2.url, alt: "Slide: over-exfoliation warning" },
-  { src: skincare3.url, alt: "Slide: hot showers and skin barrier" },
-  { src: skincare4.url, alt: "Slide: skipping sunscreen risks" },
+  { src: portfolioAssetUrl(skincare1.url), alt: "Slide: daily habits that may worsen rosacea" },
+  { src: portfolioAssetUrl(skincare2.url), alt: "Slide: over-exfoliation warning" },
+  { src: portfolioAssetUrl(skincare3.url), alt: "Slide: hot showers and skin barrier" },
+  { src: portfolioAssetUrl(skincare4.url), alt: "Slide: skipping sunscreen risks" },
 ];
 
 /** Slides for the Instagram content-concepts carousel (swipeable). */
 const CAROUSEL_05 = [
-  { src: instagram1.url, alt: "Instagram profile concept: skinbymia" },
-  { src: instagram2.url, alt: "Instagram profile concept: Lightskin skincare" },
-  { src: instagram3.url, alt: "Instagram profile concept: Glamhouse jewelry" },
-  { src: instagram4.url, alt: "Instagram profile concept: Prestige Nail Bar" },
+  { src: portfolioAssetUrl(instagram1.url), alt: "Instagram profile concept: skinbymia" },
+  { src: portfolioAssetUrl(instagram2.url), alt: "Instagram profile concept: Lightskin skincare" },
+  { src: portfolioAssetUrl(instagram3.url), alt: "Instagram profile concept: Glamhouse jewelry" },
+  { src: portfolioAssetUrl(instagram4.url), alt: "Instagram profile concept: Prestige Nail Bar" },
 ];
 
 /** Swipeable slide deck used for carousel portfolio pieces. */

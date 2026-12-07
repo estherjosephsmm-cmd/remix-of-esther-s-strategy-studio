@@ -1,9 +1,9 @@
 import { Heart } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { CAL_LINK } from "./shared";
+import { CAL_LINK, portfolioAssetUrl } from "./shared";
 import estherAsset from "@/assets/esther.png.asset.json";
 
-const HERO_PORTRAIT = estherAsset.url;
+const HERO_PORTRAIT = portfolioAssetUrl(estherAsset.url);
 
 const FLOATING_HEARTS = [
   { left: "6%", top: "62%", size: 22, delay: "0s", duration: "11s" },

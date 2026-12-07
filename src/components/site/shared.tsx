@@ -3,6 +3,12 @@ import { cn } from "@/lib/utils";
 
 export const CAL_LINK = "https://cal.com/esther-joseph/30-mins-social-media-strategy";
 export const EMAIL = "estherjoseph.smm@gmail.com";
+const PORTFOLIO_ASSET_ORIGIN = "https://strategy-esther.lovable.app";
+
+/** Resolves uploaded portfolio assets on the published host for external deployments. */
+export function portfolioAssetUrl(path: string) {
+  return new URL(path, PORTFOLIO_ASSET_ORIGIN).toString();
+}
 
 /** Fades and rises its children into view once on scroll. */
 export function Reveal({

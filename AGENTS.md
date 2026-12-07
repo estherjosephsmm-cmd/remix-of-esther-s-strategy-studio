@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Select Nitro's Vercel preset for Vercel builds and Cloudflare for other builds so each hosting target gets a compatible server runtime.
+- Resolve uploaded portfolio asset paths against the published Lovable domain so externally hosted builds can load them.
