@@ -1,4 +1,5 @@
 import { Heart } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { CAL_LINK, portfolioAssetUrl } from "./shared";
 import estherAsset from "@/assets/esther.png.asset.json";
@@ -65,6 +66,9 @@ export function Hero() {
               <a href={CAL_LINK} target="_blank" rel="noopener noreferrer">
                 Book a Free Strategy Call
               </a>
+            </Button>
+            <Button asChild variant="outline" size="pill">
+              <Link to="/clinic-audit">Take the free clinic audit</Link>
             </Button>
           </div>
         </div>

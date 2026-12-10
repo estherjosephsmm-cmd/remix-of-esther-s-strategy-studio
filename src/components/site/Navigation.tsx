@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Heart, Menu, X } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { CAL_LINK } from "./shared";
@@ -12,6 +13,7 @@ const NAV_LINKS = [
   { label: "Work", href: "#work" },
   { label: "Process", href: "#process" },
   { label: "Reviews", href: "#reviews" },
+  { label: "Free Audit", href: "/clinic-audit" },
 ];
 
 export function Navigation() {
@@ -47,12 +49,21 @@ export function Navigation() {
         <ul className="hidden items-center gap-7 lg:flex">
           {NAV_LINKS.map((link) => (
             <li key={link.href}>
-              <a
-                href={link.href}
-                className="text-sm font-medium text-slate transition-colors hover:text-rose"
-              >
-                {link.label}
-              </a>
+              {link.href === "/clinic-audit" ? (
+                <Link
+                  to="/clinic-audit"
+                  className="text-sm font-medium text-slate transition-colors hover:text-rose"
+                >
+                  {link.label}
+                </Link>
+              ) : (
+                <a
+                  href={link.href}
+                  className="text-sm font-medium text-slate transition-colors hover:text-rose"
+                >
+                  {link.label}
+                </a>
+              )}
             </li>
           ))}
         </ul>
@@ -83,13 +94,23 @@ export function Navigation() {
           <ul className="flex flex-col gap-1">
             {NAV_LINKS.map((link) => (
               <li key={link.href}>
-                <a
-                  href={link.href}
-                  onClick={() => setOpen(false)}
-                  className="block rounded-xl px-3 py-2.5 text-sm font-medium text-slate transition-colors hover:bg-blush hover:text-rose"
-                >
-                  {link.label}
-                </a>
+                {link.href === "/clinic-audit" ? (
+                  <Link
+                    to="/clinic-audit"
+                    onClick={() => setOpen(false)}
+                    className="block rounded-xl px-3 py-2.5 text-sm font-medium text-slate transition-colors hover:bg-blush hover:text-rose"
+                  >
+                    {link.label}
+                  </Link>
+                ) : (
+                  <a
+                    href={link.href}
+                    onClick={() => setOpen(false)}
+                    className="block rounded-xl px-3 py-2.5 text-sm font-medium text-slate transition-colors hover:bg-blush hover:text-rose"
+                  >
+                    {link.label}
+                  </a>
+                )}
               </li>
             ))}
           </ul>
