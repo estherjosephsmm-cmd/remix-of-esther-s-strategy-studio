@@ -15,6 +15,8 @@ const result = buildClinicAuditResult(answers);
 assert.equal(result.plan.length, 7, "the free resource should contain seven days");
 assert.match(result.recommendation, /injectables and fillers/i);
 assert.match(result.cadenceNote, /two feed posts/i);
+assert.match(result.plan[2]?.prompt ?? "", /injectables and fillers/i);
+assert.match(result.plan[6]?.prompt ?? "", /injectables and fillers/i);
 assert.equal(
   parseClinicAuditAnswers({
     service: "unknown-service",

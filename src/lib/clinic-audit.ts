@@ -163,7 +163,7 @@ export function buildClinicAuditResult(answers: ClinicAuditAnswers): ClinicAudit
         format: "Feed post",
         title: "Explain what a consultation looks like",
         prompt:
-          "Walk through the first step, the questions your team asks, and how someone can find out whether ${serviceLabel.toLowerCase()} is appropriate for them.",
+          `Walk through the first step, the questions your team asks, and how someone can find out whether ${serviceLabel.toLowerCase()} is appropriate for them.`,
       },
       {
         day: "Day 4",
@@ -191,7 +191,7 @@ export function buildClinicAuditResult(answers: ClinicAuditAnswers): ClinicAudit
         format: "Feed post or Stories",
         title: "Make the next step easy to understand",
         prompt:
-          "State who can contact the clinic, how to enquire about ${serviceLabel.toLowerCase()}, and what happens after they reach out. Use one direct, low-pressure call to action.",
+          `State who can contact the clinic, how to enquire about ${serviceLabel.toLowerCase()}, and what happens after they reach out. Use one direct, low-pressure call to action.`,
       },
     ],
   };
