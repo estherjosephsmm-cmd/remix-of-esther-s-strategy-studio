@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "1e1dc7ef-204c-4e41-95d1-8f7c47b4b070",
-  "project_id": "0ceaa7a1-3daf-4944-b36d-4dd8501fe722",
-  "url": "/__l5e/assets-v1/1e1dc7ef-204c-4e41-95d1-8f7c47b4b070/hair_5.png",
-  "r2_key": "a/v1/0ceaa7a1-3daf-4944-b36d-4dd8501fe722/1e1dc7ef-204c-4e41-95d1-8f7c47b4b070/hair_5.png",
-  "original_filename": "hair_5.png",
-  "size": 2813315,
   "content_type": "image/png",
-  "created_at": "2026-09-01T00:35:18Z"
+  "created_at": "2026-09-01T00:35:18Z",
+  "original_filename": "hair_5.png",
+  "project_id": "6174490b-f787-4a3f-84b0-f7a97b3cc48d",
+  "r2_key": "a/v1/6174490b-f787-4a3f-84b0-f7a97b3cc48d/1e1dc7ef-204c-4e41-95d1-8f7c47b4b070/hair_5.png",
+  "size": 2813315,
+  "url": "/__l5e/assets-v1/1e1dc7ef-204c-4e41-95d1-8f7c47b4b070/hair_5.png",
+  "version": 1
 }
