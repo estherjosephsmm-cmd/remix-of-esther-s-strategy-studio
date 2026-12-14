@@ -8,6 +8,7 @@ import { CAL_LINK } from "./shared";
 const NAV_LINKS = [
   { label: "Home", href: "#home" },
   { label: "About", href: "#about" },
+  { label: "Meet Esther", href: "#introduction" },
   { label: "Services", href: "#services" },
   { label: "Pricing", href: "#pricing" },
   { label: "Work", href: "#work" },
@@ -46,7 +47,7 @@ export function Navigation() {
           <span className="truncate">Esther Joseph</span>
         </a>
 
-        <ul className="hidden items-center gap-7 lg:flex">
+        <ul className="hidden items-center gap-3 xl:gap-5 lg:flex">
           {NAV_LINKS.map((link) => (
             <li key={link.href}>
               {link.href === "/clinic-audit" ? (
